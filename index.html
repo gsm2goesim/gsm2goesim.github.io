@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Connectivity Guide | eSIM, Roaming & Mobile Internet</title>
+  <meta name="description" content="Practical guides to staying connected while traveling internationally. Compare travel eSIMs, roaming, physical SIM cards, mobile internet, and phone compatibility.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://gsm2goesim.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Travel Connectivity Guide">
+  <meta property="og:description" content="Helpful travel guides to eSIM technology, international roaming, and mobile internet abroad.">
+  <meta property="og:url" content="https://gsm2goesim.github.io/">
+  <meta name="theme-color" content="#123c5a">
+  <style>
+    :root {
+      --navy: #073FAE;
+      --blue: #0645B8;
+      --teal: #5AA900;
+      --green: #5AA900;
+      --ink: #1c2b38;
+      --muted: #5e7180;
+      --pale: #f1f6e9;
+      --line: #dce7ed;
+      --white: #fff;
+      --shadow: 0 12px 35px rgba(7, 63, 174, .10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--ink); background: #fff; line-height: 1.65;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    header { border-bottom: 1px solid var(--line); background: rgba(255,255,255,.96); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 800; color: var(--navy); font-size: 1.08rem; }
+    .logo { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; color: white; background: linear-gradient(135deg, var(--blue), var(--green)); font-weight: 900; }
+    nav { display: flex; align-items: center; gap: 25px; font-size: .94rem; }
+    nav a { color: var(--ink); font-weight: 600; }
+    .nav-cta, .button { display: inline-block; border-radius: 999px; padding: 11px 19px; background: var(--green); color: white; font-weight: 700; }
+    .nav-cta:hover, .button:hover { text-decoration: none; background: #478600; }
+    .hero { padding: 82px 0 72px; background: radial-gradient(ellipse at 80% 15%, #e2f2c9 0, transparent 35%), linear-gradient(135deg, #edf3ff, #f9fbff 60%, #f1f8e7); }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 45px; align-items: center; }
+    .eyebrow { color: var(--green); font-size: .8rem; letter-spacing: .13em; text-transform: uppercase; font-weight: 800; }
+    h1 { margin: 13px 0 18px; font-size: clamp(2.4rem, 5.2vw, 4.2rem); line-height: 1.08; letter-spacing: -.04em; color: var(--navy); }
+    .hero p { max-width: 620px; font-size: 1.12rem; color: var(--muted); }
+    .hero-actions { display: flex; gap: 13px; flex-wrap: wrap; margin-top: 28px; }
+    .button.secondary { background: white; color: var(--navy); border: 1px solid var(--line); }
+    .visual { min-height: 310px; border-radius: 28px; padding: 26px; background: linear-gradient(145deg, #073FAE, #0645B8 58%, #5AA900); box-shadow: var(--shadow); color: white; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; position: relative; }
+    .visual:after { content: ""; position: absolute; width: 240px; height: 240px; border: 38px solid rgba(255,255,255,.12); border-radius: 50%; right: -70px; bottom: -70px; }
+    .phone { width: 135px; height: 215px; margin: 0 auto; border: 7px solid #eaf7fc; border-radius: 25px; background: #fff; color: var(--navy); display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 15px 30px rgba(0,0,0,.2); }
+    .phone .signal { font-size: 2.6rem; color: var(--green); }
+    .phone strong { font-size: .95rem; }
+    .phone small { color: var(--muted); }
+    .visual-caption { font-weight: 700; position: relative; z-index: 1; }
+    section { padding: 72px 0; }
+    .section-head { max-width: 700px; margin-bottom: 32px; }
+    h2 { color: var(--navy); font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.2; margin: 0 0 13px; letter-spacing: -.025em; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card { border: 1px solid var(--line); border-radius: 18px; padding: 25px; background: white; box-shadow: 0 4px 18px rgba(18,60,90,.035); transition: transform .18s, box-shadow .18s; }
+    .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .card-icon { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--pale); color: var(--navy); font-size: 1.45rem; margin-bottom: 17px; }
+    .card h3 { margin: 0 0 9px; font-size: 1.15rem; color: var(--navy); }
+    .card p { margin: 0 0 18px; color: var(--muted); font-size: .95rem; }
+    .read-link { font-weight: 800; }
+    .feature { background: var(--pale); }
+    .feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; align-items: center; }
+    .checks { list-style: none; padding: 0; margin: 22px 0; }
+    .checks li { margin: 11px 0; padding-left: 30px; position: relative; }
+    .checks li:before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 900; }
+    .callout { padding: 30px; border-radius: 22px; background: white; border: 1px solid var(--line); box-shadow: var(--shadow); }
+    .callout h3 { margin-top: 0; color: var(--navy); }
+    .faq { max-width: 820px; }
+    details { padding: 18px 0; border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; color: var(--navy); font-weight: 750; }
+    details p { color: var(--muted); margin-bottom: 0; }
+    .final-cta { background: linear-gradient(120deg, #073FAE, #0645B8 68%, #5AA900); color: white; text-align: center; padding: 60px 25px; border-radius: 26px; }
+    .final-cta h2 { color: white; }
+    .final-cta p { color: #d9edf5; max-width: 680px; margin: 0 auto 25px; }
+    .final-cta .button { background: white; color: var(--navy); }
+    footer { margin-top: 72px; padding: 30px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+    .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    @media (max-width: 850px) {
+      .hero-grid, .feature-grid { grid-template-columns: 1fr; }
+      .visual { max-width: 520px; width: 100%; margin: auto; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      nav { gap: 14px; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 28px, 1120px); }
+      .nav { padding: 13px 0; align-items: flex-start; flex-direction: column; gap: 12px; }
+      nav { width: 100%; flex-wrap: wrap; font-size: .88rem; }
+      .hero { padding: 54px 0; }
+      section { padding: 54px 0; }
+      .cards { grid-template-columns: 1fr; }
+      .visual { min-height: 280px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Travel Connectivity Guide",
+    "url": "https://gsm2goesim.github.io/",
+    "description": "Helpful guides to eSIM technology, international roaming, and mobile internet abroad."
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Travel Connectivity Guide home">
+        <span class="logo">TC</span><span>Travel Connectivity Guide</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#guides">Guides</a>
+        <a href="#connectivity">Connectivity</a>
+        <a href="#faq">FAQs</a>
+        <a class="nav-cta" href="https://gsm2go.com/plans" target="_blank" rel="noopener">Explore eSIM Plans</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Travel smarter · Stay connected</div>
+          <h1>Reliable internet, wherever your journey takes you.</h1>
+          <p>Practical guides to mobile connectivity abroad. Learn about travel eSIMs, roaming, local SIM cards, phone compatibility, and ways to stay connected across borders.</p>
+          <div class="hero-actions">
+            <a class="button" href="#guides">Explore travel guides</a>
+            <a class="button secondary" href="https://gsm2go.com/" target="_blank" rel="noopener">Visit GSM2GO</a>
+          </div>
+        </div>
+        <div class="visual" aria-label="Illustration of a connected smartphone">
+          <div class="phone">
+            <div class="signal">◉</div>
+            <strong>Connected</strong>
+            <small>Travel data ready</small>
+          </div>
+          <div class="visual-caption">Stay online for maps, messages, bookings, and more.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Helpful resources</div>
+          <h2>Explore our travel connectivity guides</h2>
+          <p>Understand your options before your next trip with practical, easy-to-follow information.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">🌍</div>
+            <h3>International eSIM Guide</h3>
+            <p>Learn what an eSIM is, how it works, and why digital connectivity can be useful when traveling internationally.</p>
+            <a class="read-link" href="https://github.com/gsm2goesim/travel-esim-guide" target="_blank" rel="noopener">Read the guide →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">📱</div>
+            <h3>eSIM vs Physical SIM</h3>
+            <p>Compare digital and traditional SIM cards, including setup, convenience, device needs, and travel use cases.</p>
+            <a class="read-link" href="https://github.com/gsm2goesim/esim-vs-physical-sim" target="_blank" rel="noopener">Read the comparison →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">📲</div>
+            <h3>eSIM Compatible Phones</h3>
+            <p>Find out what to check on your smartphone before choosing a travel eSIM or installing a digital SIM profile.</p>
+            <a class="read-link" href="https://github.com/gsm2goesim/esim-compatible-phones" target="_blank" rel="noopener">Check compatibility →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🧭</div>
+            <h3>Mobile Internet Abroad</h3>
+            <p>Explore Wi-Fi, roaming, local SIM cards, and travel eSIMs to decide how to stay online overseas.</p>
+            <a class="read-link" href="https://github.com/gsm2goesim/travel-mobile-internet-guide" target="_blank" rel="noopener">Read the internet guide →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">💳</div>
+            <h3>Roaming Costs & Alternatives</h3>
+            <p>Compare international roaming with other connectivity options and learn what to review before your trip.</p>
+            <a class="read-link" href="https://github.com/gsm2goesim/international-roaming-costs" target="_blank" rel="noopener">Compare options →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">✈️</div>
+            <h3>Plan Your Connectivity</h3>
+            <p>Review your destination coverage, data needs, device support, and activation details before departure.</p>
+            <a class="read-link" href="https://gsm2go.com/plans" target="_blank" rel="noopener">Explore travel eSIM plans →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" id="connectivity">
+      <div class="wrap feature-grid">
+        <div>
+          <div class="eyebrow">Before you travel</div>
+          <h2>Choose connectivity that fits your trip</h2>
+          <p>There is no single best option for every traveler. Your destination, length of stay, data usage, phone compatibility, and need for calls or SMS all matter.</p>
+          <ul class="checks">
+            <li>Check whether your phone supports eSIM and is unlocked.</li>
+            <li>Confirm coverage for every country on your itinerary.</li>
+            <li>Compare data allowances, validity, and total price.</li>
+            <li>Review hotspot, voice, and SMS availability.</li>
+            <li>Understand installation steps and when activation begins.</li>
+          </ul>
+          <a class="button" href="https://gsm2go.com/plans" target="_blank" rel="noopener">Compare GSM2GO plans</a>
+        </div>
+        <aside class="callout">
+          <h3>What is a travel eSIM?</h3>
+          <p>An eSIM is a digital SIM profile that can be installed on a compatible device. Travel eSIM plans can provide mobile data in selected countries without needing to insert a new physical SIM card.</p>
+          <p>Plan details, network coverage, speeds, and calling features vary by provider and destination. Always review the terms before purchase.</p>
+          <a class="read-link" href="https://gsm2go.com/" target="_blank" rel="noopener">Learn more at GSM2GO →</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap faq">
+        <div class="section-head">
+          <div class="eyebrow">Quick answers</div>
+          <h2>Travel connectivity FAQs</h2>
+          <p>Some common questions to consider when preparing mobile internet for a trip abroad.</p>
+        </div>
+        <details>
+          <summary>Does every smartphone support eSIM?</summary>
+          <p>No. Support varies by exact model, regional variant, and carrier restrictions. Check your device specifications and provider compatibility information before buying.</p>
+        </details>
+        <details>
+          <summary>Is a travel eSIM always cheaper than roaming?</summary>
+          <p>Not always. Compare your home operator's roaming package with available travel eSIM plans, considering data allowance, coverage, validity, and any additional charges.</p>
+        </details>
+        <details>
+          <summary>Can I keep my regular SIM while using a travel eSIM?</summary>
+          <p>Many compatible phones support dual-SIM use. You may be able to keep your primary SIM for calls or messages and use the travel eSIM for data, depending on device and carrier settings.</p>
+        </details>
+        <details>
+          <summary>Can one eSIM plan cover several countries?</summary>
+          <p>Some regional or global plans cover multiple destinations. Check the plan's country list and any country-specific conditions before purchasing.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="final-cta">
+          <h2>Get ready for your next trip</h2>
+          <p>Explore international connectivity options, check destination coverage, and compare travel data plans before you leave.</p>
+          <a class="button" href="https://gsm2go.com/plans" target="_blank" rel="noopener">Explore GSM2GO eSIM plans</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>© <span id="year">2026</span> Travel Connectivity Guide. Informational resource for travelers.</span>
+      <span><a href="https://gsm2go.com/" target="_blank" rel="noopener">GSM2GO</a> · <a href="#guides">Travel guides</a></span>
+    </div>
+  </footer>
+</body>
+</html>
